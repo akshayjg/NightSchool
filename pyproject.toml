@@ -1,0 +1,22 @@
+[project]
+name = "night-school"
+version = "0.1.0"
+description = "A support desk that trains a small local model on a big model's answers and moves jobs to it once it passes an exam."
+readme = "README.md"
+authors = [{ name = "Akshay Jose George" }]
+license = "PolyForm-Noncommercial-1.0.0"
+license-files = ["LICENSE"]
+requires-python = ">=3.14"
+dependencies = [
+    "google-genai==3.10.0",
+    "matplotlib==3.11.2",
+    "ollama==0.6.5",
+    "python-dotenv==1.2.4",
+]
+
+[dependency-groups]
+dev = ["pytest"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
