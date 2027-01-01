@@ -108,6 +108,18 @@ The exams grew over time, so scores from different rounds aren't directly compar
 | `leave`: exactly 11 days | Round 4: 16/16 | 16/16 |
 | `leave`: Hinglish event request with a letter, 11 to 14 days | Round 4: 14/15 | 15/15 |
 
+## What training changed inside the model
+
+I compared each round's weights with the original Qwen3.5-2B. The figures are the size of the change relative to the original weights, averaged over the 96 weight matrices I trained.
+
+| Round | 1 | 2 | 3 | 4 | 5 | 6 | 7 |
+|---|---|---|---|---|---|---|---|
+| Average change | 0.87% | 0.87% | 0.94% | 0.94% | 1.00% | 0.99% | 1.03% |
+
+Moving the trained parts by about 1% was enough to take `leave` from 9/13 on the untrained model's first exam to 74/74. As a check, I also compared 18 matrices that training should have left alone, and none had changed.
+
+The README banner is drawn from these numbers: 7 rings for the rounds, 24 sectors for the network's layers, and brighter marks where a matrix moved further than others of its kind. Both sets of weights are stored in 8-bit form, so small rounding differences are included.
+
 ## Limits
 
 - **The messages are simulated.** They come from templates, and real students will write in ways these don't cover.
