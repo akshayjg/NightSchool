@@ -1,6 +1,6 @@
-<p align="center"><img src=".github/banner.jpg" alt="I trained my own AI. It took Gemini's job. Night School: Qwen3.5-2B, fine-tuned over 7 rounds to take over a support desk." width="100%"></p>
+<p align="center"><img src=".github/banner.jpg" alt="Night School: a fine-tuned 2B model that takes over support-desk work from Gemini, one task at a time" width="100%"></p>
 
-<p align="center"><sub>The core is drawn from the model's own weights. Each ring is one training round, and brighter marks are the parts <a href="docs/FINDINGS.md#what-training-changed-inside-the-model">training changed most</a>.</sub></p>
+<p align="center"><sub>Each line is one of the model's 24 layers. Peaks show where <a href="docs/FINDINGS.md#what-training-changed-inside-the-model">fine-tuning changed the weights</a> most.</sub></p>
 
 <p align="center">
 <img alt="Student: Qwen3.5-2B" src="https://img.shields.io/badge/student-Qwen3.5--2B-f59e0b?style=flat-square">
@@ -21,7 +21,7 @@
 
 # Night School
 
-**I fine-tuned a 2-billion-parameter model to take over a support desk from Gemini. It earns each job by passing an exam, and it runs on a desktop CPU.**
+**A small language model, fine-tuned to take over support-desk work from Gemini. It takes on each job only after passing an exam on it, and it runs on a desktop CPU.**
 
 <table align="center">
 <tr>

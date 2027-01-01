@@ -118,7 +118,7 @@ I compared each round's weights with the original Qwen3.5-2B. The figures are th
 
 Moving the trained parts by about 1% was enough to take `leave` from 9/13 on the untrained model's first exam to 74/74. As a check, I also compared 18 matrices that training should have left alone, and none had changed.
 
-The README banner is drawn from these numbers: 7 rings for the rounds, 24 sectors for the network's layers, and brighter marks where a matrix moved further than others of its kind. Both sets of weights are stored in 8-bit form, so small rounding differences are included.
+The README banner is drawn from round 7's weights. Each line is one layer, showing how much one of its weight matrices (`ffn_down`) changed from one end to the other. The peaks are smoothed and exaggerated so they are easy to see. Both sets of weights are stored in 8-bit form, so small rounding differences are included.
 
 ## Limits
 
